@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">BusinessCard</string>
+
+    <!-- Business Card Strings -->
+    <string name="my_name">Adinda Khai</string>
+    <string name="my_title">Mahasiswa Teknologi Informasi</string>
+    <string name="my_phone_number">+62 878 7439 1803</string>
+    <string name="twitter_handle">arcaydin</string>
+    <string name="my_email">sumantoputriadinda@gmail.com</string>
+</resources>
